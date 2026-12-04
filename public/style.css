@@ -130,6 +130,10 @@ kbd { font: 8px var(--sans); white-space: nowrap; border: 1px solid var(--line);
 .newsletter-form button { border: 0; background: transparent; cursor: pointer; font-size: 10px; white-space: nowrap; }
 .newsletter-form button span { margin-left: 8px; }
 .newsletter > small { display: block; color: #8e827d; font-size: 8px; margin-top: 11px; }
+.care-section { display: grid; grid-template-columns: 1fr 1fr; gap: 12%; padding: 66px 13%; background: #f7f5ef; }
+.care-section article { scroll-margin-top: 100px; }
+.care-section h2 { font-size: 30px; }
+.care-section article > p:last-child { max-width: 430px; margin: 14px 0 0; color: var(--muted); font-size: 10px; line-height: 1.9; }
 footer { background: #f9f7f1; padding: 59px 10% 18px; }
 .footer-main { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 48px; }
 .footer-main h4 { font-size: 9px; margin: 0 0 17px; font-weight: 600; }
@@ -236,6 +240,8 @@ footer { background: #f9f7f1; padding: 59px 10% 18px; }
   .newsletter { padding: 60px 7%; }
   .newsletter h2 { font-size: 34px; }
   .newsletter-flower { left: 3%; top: 22%; font-size: 40px; }
+  .care-section { grid-template-columns: 1fr; gap: 33px; padding: 52px 7%; }
+  .care-section h2 { font-size: 28px; }
   footer { padding: 47px 6% 17px; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 30px 20px; }
   .footer-brand { grid-column: 1/-1; }

@@ -201,7 +201,7 @@ document.getElementById("cartItems").addEventListener("click", (event) => {
   if (quantityButton) {
     const item = cart.find((entry) => entry.id === quantityButton.dataset.quantity);
     if (!item) return;
-    item.quantity += Number(quantityButton.dataset.change);
+    item.quantity = Math.min(99, item.quantity + Number(quantityButton.dataset.change));
     if (item.quantity <= 0) cart = cart.filter((entry) => entry.id !== item.id);
     saveState();
     renderCart();
